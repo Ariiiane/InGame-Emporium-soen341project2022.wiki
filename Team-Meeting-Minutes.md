@@ -1,10 +1,18 @@
 Notes from the meetings
 
-### Sprint 1
-- 01/14/2022 - [Meeting 1](https://github.com/Ariiiane/SOEN341/wiki/Meeting-1)
+## Meeting 1 - January 14 2022 @ 13:05
 
-### Sprint 2
+### Attendees
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Camille Granade, Aryan Shirazi
 
-### Sprint 3
+### Agenda
+- Introduction
+- GitHub familiaristion
+- Choosing a Framework
 
-### Sprint 4
+### Decisions
+- Use Laravel (backend) and React (front end)
+- Create a game theme
+
+### TODO
+- Familiarize with Laravel & try to set up a local environment with basic landing page
