@@ -1,6 +1,6 @@
 Notes from the meetings
 
-## Meeting 1 - January 14 2022 @ 13:05
+## Virtual Meeting 1 - January 14 2022 @ 13:05 (30 minutes)
 
 ### Attendees
 Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Camille Granade, Aryan Shirazi
