@@ -1,4 +1,4 @@
-Notes from the meetings
+# Sprint 1
 
 ## Meeting 1
 January 14 2022 @ 13:05 (30 minutes)
