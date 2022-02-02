@@ -4,7 +4,7 @@ All information regarding the setup and use of the database.
 ![db schema](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/blob/main/resources/dbschema.jpg)
 
 ## Setup
-Run the following sql file (or statements separately):
+Run the following sql file (or statements separately) in the soen341 database :
 ```
 CREATE TABLE `orders` (
   `id` int(11) NOT NULL PRIMARY KEY AUTO_INCREMENT,
