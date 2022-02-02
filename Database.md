@@ -54,3 +54,9 @@ CREATE TABLE `users` (
   `address` varchar(200) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
 ```
+
+If you want to run the basic sample at /dbsample you also have to run (assuming your db name is soen341):
+```
+INSERT INTO soen341.products (product_id,name,description,department,manufacturer,price,unit,format,inventory,image_path) VALUES
+	 (42,'Heart Container','Gives an extra heart.','Zelda','Magic',120.0,'un','un',3,'/images/zelda/heart_container.png');
+```
