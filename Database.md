@@ -7,6 +7,7 @@ All information regarding the setup and use of the database.
 In your Laravel environment, run:
 - `sail artisan migrate` (if you are using docker)
 - `php artisan migrate` (if you are using some kind of 'AMP' stack)
+
 *This will create all the database tables for you. Upon running the command you can verify if the tables were created or not.*
 
 If you want to run the basic sample at /dbReadSample you also have to run directly in the database (for now):
