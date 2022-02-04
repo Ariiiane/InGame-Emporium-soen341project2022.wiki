@@ -12,6 +12,6 @@ In your Laravel environment, run:
 
 If you want to run the basic sample at /dbReadSample you also have to run directly in the database (for now):
 ```
-INSERT INTO soen341.products (product_id,name,description,department,manufacturer,price,unit,format,inventory,image_path) VALUES
-	 (42,'Heart Container','Gives an extra heart.','Zelda','Magic',120.0,'un','un',3,'/images/zelda/heart_container.png');
+INSERT INTO soen341.products INSERT INTO soen341.products (product_id,name,description,department,manufacturer,price,unit,format,inventory,image_path, created_at, updated_at) VALUES
+	 (42,'Heart Container','Gives an extra heart.','Zelda','Magic',120.0,'un','un',3,'/images/zelda/heart_container.png', NOW(), NOW());
 ```
