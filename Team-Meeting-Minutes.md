@@ -1,7 +1,6 @@
-# Sprint 1
+## Sprint 1
 
-## Meeting 1
-January 14 2022 @ 13:05 (30 minutes)
+<details><summary>Meeting 1 January 14 2022 @ 13:05</summary><br>
 
 **Attendees**
 Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Camille Granade, Aryan Shirazi
@@ -17,10 +16,9 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 **TODO**
 - Familiarize with Laravel & try to set up a local environment with basic landing page
+</details>
 
-
-## Meeting 2
-Jaunary 28 2022 @ 12:50 (30 minutes)
+<details><summary>Meeting 2 Jaunary 28 2022 @ 12:50</summary><br>
 
 **Attendees**
 Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Camille Granade, Aryan Shirazi
@@ -40,11 +38,11 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Self-assign tasks for the issues 
 - Finish the user stories
 - Add description
+</details>
 
-# Sprint 2
+## Sprint 2
 
-## Meeting 3
-February 4 2022 @ 1:00 (30 minutes)
+<details><summary>Meeting 3 February 4 2022 @ 1:00</summary><br>
 
 **Attendees**
 Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
@@ -63,3 +61,4 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Self-assign tasks for the issues 
 - Identify at least 2 acceptance test suits for the user stories (write on wiki page)
 - Identify the risks, consequences, and possible countermeasures
+</details>
