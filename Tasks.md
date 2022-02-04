@@ -1,3 +1,47 @@
+## Tasks
+<table>
+    <tr>
+        <th>Sprints</th>
+		<th>Tasks</th>
+    </tr>
+	<tr>
+		<td>Sprint 1<br>Jan 30</td>
+		<td>
+			<ul>
+				<li>GitHub Initiation</li>
+				<li>README file submission</li>
+				<li>Task breakdown</li>
+				<li>Commits of all members</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<td>Sprint 2 <br>Feb 20</td>
+		<td>
+			Consider 2 features (Browsing for items and profile management):
+			<ul>
+				<li>Create issues</li>
+				<li>Break down user stories into tasks with proper references</li>
+				<li>Allocate story points with explanation</li>
+				<li>Develop at least one feature and implement it</li>
+				<li>Identify at least two acceptance test suites for the user stories</li>
+				<li>Identify the risks, consequences and possible countermeasures</li>
+				<li>Summarize final plan for the next sprint</li>
+				<li>Update meeting minutes</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<td>Sprint 3<br>Mar 20</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Sprint 4<br>Apr 8</td>
+		<td></td>
+	</tr>
+</table>
+
+## Task Breakdown
 <table>
 	<tr>
 		<th>Members</th>
