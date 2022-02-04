@@ -41,7 +41,9 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Finish the user stories
 - Add description
 
-## Meeting 
+# Sprint 2
+
+## Meeting 3
 February 4 2022 @ 1:00 (30 minutes)
 
 **Attendees**
