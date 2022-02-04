@@ -1,11 +1,8 @@
-# Project Records
+### Welcome to the InGame Emporium wiki
 
-## Sprint 1
-
-[Sprint 1 Documentation](https://docs.google.com/document/d/1uj-Vot-5ermKZCmlcfEkmPnVGYKxUPI9qKY6h1QdCfA/edit?usp=sharing)
-
-## Sprint 2
-
-## Sprint 3
-
-## Sprint 4
+- [Project Description](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Project-Description)
+- [Project Records](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Project-Records)
+- [Task Breakdown](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Task-Breakdown)
+- [Team Meeting Minutes](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Team-Meeting-Minutes)
+- [User Stories](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/User-Stories)
+- [Database](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Database)
