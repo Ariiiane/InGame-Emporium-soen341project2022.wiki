@@ -3,7 +3,7 @@
 
 [User Stories](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/User-Stories)
 
-[Task Breakdown]()
+[Task Breakdown](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Task-Breakdown)
 
 ## Sprint 2
 
