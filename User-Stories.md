@@ -1,4 +1,4 @@
-## User Story 1: My List
+## User Story 1
 <table>
 	<tr>
 		<th colspan="3">My List</th>
@@ -37,7 +37,7 @@
 	</tr>
 </table>
 
-## User Story 2: Visual Apperance and Readability
+## User Story 2
 <table>
 	<tr>
 		<th colspan="3">My List</th>
@@ -74,7 +74,7 @@
 	</tr>
 </table>
 
-## User Story 3: As a user, I want to be able to create an account
+## User Story 3
 <table>
 	<tr>
 		<th colspan="3">As a user, I want to be able to create an account</th>
@@ -104,7 +104,7 @@
 	</tr>
 </table>
 
-## User Story 4: Checkout and Payment
+## User Story 4
 <table>
 	<tr>
 		<th colspan="3">Checkout and Payment</th>
