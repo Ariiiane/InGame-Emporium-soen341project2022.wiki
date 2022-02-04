@@ -2,7 +2,7 @@
 
 - [Project Description](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Project-Description)
 - [Project Records](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Project-Records)
-- [Task Breakdown](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Task-Breakdown)
+- [Tasks and Breakdown](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Task-Breakdown)
 - [Team Meeting Minutes](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Team-Meeting-Minutes)
 - [User Stories](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/User-Stories)
 - [Database](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Database)
