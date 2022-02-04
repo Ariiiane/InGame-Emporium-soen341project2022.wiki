@@ -40,3 +40,24 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Self-assign tasks for the issues 
 - Finish the user stories
 - Add description
+
+## Meeting 
+February 4 2022 @ 1:00 (30 minutes)
+
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
+
+**Agenda**
+- Discussion sprint 2 
+- Introduction about creating branches from main
+- Edit User Story 
+
+**Decisions**
+- Jacques-Andre will edit the user story
+- Aryan will review the first pull request
+
+**TODO**
+- Everyone should create their own branch out of main 
+- Self-assign tasks for the issues 
+- Identify at least 2 acceptance test suits for the user stories (write on wiki page)
+- Identify the risks, consequences, and possible countermeasures
