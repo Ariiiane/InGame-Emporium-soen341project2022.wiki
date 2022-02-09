@@ -1,6 +1,7 @@
 - create a new base laravel project called "soen341"
 
 - remove all folders from app -> tests + README.md + .gitignore
+![](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/blob/initial-setup/docs/LaravelProjectSetup/Files%20to%20remove.PNG)
 
 - clone repo to the same folder as your newly created project
 
@@ -9,7 +10,9 @@
 - open .env file in your IDE and change DB_DATABASE parameter to "soen341" 
 
 - run following command from the repo directory: `php artisan migrate` 
+![](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/blob/initial-setup/docs/LaravelProjectSetup/phpmigratecommand.PNG)
 
 - navigate to public folder from your browser (as an example you may have "localhost/soen341/InGame-Emporium-soen341project2022/public", but this might be different depending on your folder structure)
+![](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/blob/initial-setup/docs/LaravelProjectSetup/phpmigratecommand.PNG)
 
 
