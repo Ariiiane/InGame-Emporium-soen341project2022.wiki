@@ -1,6 +1,6 @@
 - create a new base laravel project called "soen341"
 
-- remove all folders from app -> tests + README.md 
+- remove all folders from app -> tests + README.md + .gitignore
 
 - clone repo to the same folder as your newly created project
 
