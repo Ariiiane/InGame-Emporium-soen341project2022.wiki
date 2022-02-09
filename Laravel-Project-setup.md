@@ -13,6 +13,4 @@
 ![](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/blob/initial-setup/docs/LaravelProjectSetup/phpmigratecommand.PNG)
 
 - navigate to public folder from your browser (as an example you may have "localhost/soen341/InGame-Emporium-soen341project2022/public", but this might be different depending on your folder structure)
-![](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/blob/initial-setup/docs/LaravelProjectSetup/phpmigratecommand.PNG)
-
-
+![](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/blob/initial-setup/docs/LaravelProjectSetup/navitate%20to%20browser.PNG)
