@@ -62,3 +62,23 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Identify at least 2 acceptance test suits for the user stories (write on wiki page)
 - Identify the risks, consequences, and possible countermeasures
 </details>
+
+<details><summary>Discord Chat Meeting 4 February 9 2022 @ 12:00</summary><br>
+
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
+
+**Progress**
+- Jacques-Andre & Aryan made initial set up work
+- Aryan reviewed the first pull request
+- Jacques-Andre & Aryan posted steps for the rest of the group members to follow for the initial set up
+
+**Discussion**
+- Specific questions were asked in order to help each other make the initial set up work
+
+**TODO**
+- Everyone should have the initial set up working
+- Self-assign tasks for the issues 
+- Identify at least 2 acceptance test suits for the user stories (write on wiki page)
+- Identify the risks, consequences, and possible countermeasures
+</details>
