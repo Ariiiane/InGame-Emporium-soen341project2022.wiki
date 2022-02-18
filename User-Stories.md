@@ -40,7 +40,7 @@
 ## User Story 2
 <table>
 	<tr>
-		<th colspan="3">My List</th>
+		<th colspan="3">Visual Appearance and Readability</th>
 	</tr>
 	<tr>
 		<td>
