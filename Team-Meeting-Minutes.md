@@ -1,4 +1,4 @@
-## ### ## Sprint 1
+ ## Sprint 1
 
 <details><summary>Meeting 1 January 14 2022 @ 13:05</summary><br>
 
