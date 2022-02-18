@@ -9,6 +9,8 @@
 
 Plan for Sprint 3
 
+Risks, Consequences & Countermesure
+
 
 ## Sprint 3
 
