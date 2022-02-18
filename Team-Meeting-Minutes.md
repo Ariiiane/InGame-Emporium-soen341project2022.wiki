@@ -83,7 +83,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Identify the risks, consequences, and possible countermeasures
 </details>
 
-<details><summary>Meeting 3 February 4 2022 @ 1:00</summary><br>
+<details><summary>Meeting 3 February 18 2022 @ 1:00</summary><br>
 
 
 </details>
