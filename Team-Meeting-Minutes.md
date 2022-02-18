@@ -1,4 +1,4 @@
-## Sprint 1
+## ### ## Sprint 1
 
 <details><summary>Meeting 1 January 14 2022 @ 13:05</summary><br>
 
@@ -81,4 +81,9 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Self-assign tasks for the issues 
 - Identify at least 2 acceptance test suits for the user stories (write on wiki page)
 - Identify the risks, consequences, and possible countermeasures
+</details>
+
+<details><summary>Meeting 3 February 4 2022 @ 1:00</summary><br>
+
+
 </details>
