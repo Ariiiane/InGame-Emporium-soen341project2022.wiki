@@ -10,12 +10,11 @@
 				<li>User can add and remove items to their cart.</li>
 				<li>User receives a confirmation message of modifications done to his cart.</li>
 				<li>User can view their cart items.</li>
-				<li>User can move his cart items to the cart and vice-versa.</li>
 			</ul>
 		</td>
 		<td>
 			<strong>PRIORITY</strong><br>
-			Medium (core feature but others have higher priority)<br><br><br><br><br>
+			Medium<br><br><br><br><br>
 		</td>
 		<td>
 			<strong>STORY POINTS</strong><br>
@@ -25,12 +24,10 @@
 	<tr>
 		<td colspan="3">
 			<strong>DESCRIPTION</strong><br>
-			As a logged in web user,  items can be selected to go to the list instead of the cart for future purchases. An "Add to my list" button can be added as an option to all items. When selected, it will store the item to the user’s "My List":
+			As a logged in web user,  items can be selected to go to the cart for future purchases. 
 			<ul>
-				<li>If you select “My List”, all the items selected will be listed.</li>
-				<li>If you select “Remove”, the item will be removed from the list.</li>
+				<li>If you select “Remove”, the item will be removed from the cart.</li>
 				<li>If you select “Add to cart”, the item will be added to the cart.</li>
-				<li>If you select “Move to my list”, the item from the cart will be moved to the user’s list.</li>
 			</ul>
 			In all cases a confirmation message will appear explaining the modification that was done.
 		</td>
@@ -57,7 +54,7 @@
 		</td>
 		<td>
 			<strong>STORY POINTS</strong><br>
-			4<br><br><br><br>
+			10<br><br><br><br>
 		</td>
 	</tr>
 	<tr>
@@ -124,7 +121,7 @@
 		</td>
 		<td>
 			<strong>STORY POINTS</strong><br>
-			4<br><br><br><br><br>
+			7<br><br><br><br><br>
 		</td>
 	</tr>
 	<tr>
