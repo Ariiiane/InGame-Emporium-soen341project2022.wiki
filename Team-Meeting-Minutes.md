@@ -105,10 +105,10 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 **TODO**
 - Maria will work on design of site-wide style and headers & footers
 - Ariane will work on designing cart page layout
-- Jay will docuemtn risk and consequences and acceptance tests
+- Jay will document risks, consequences and acceptance tests as well as browsing for content for products page
 - Hilary will work on profile managements for users, admins and sellers
 - Aryan will work on product page layout implementation
-- Camille will work on gathering content for product page
+- Camille will work on browsing for available items
 - Chloe will work on user creation and authentication
 
 **Progress**
