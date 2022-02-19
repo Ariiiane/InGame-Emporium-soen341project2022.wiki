@@ -1,16 +1,16 @@
 ## User Story 1
 <table>
 	<tr>
-		<th colspan="3">My List</th>
+		<th colspan="3">Cart</th>
 	</tr>
 	<tr>
 		<td>
 			<strong>ACCEPTANCE TEST</strong><br>
 			<ul>
-				<li>User can add and remove items to their list.</li>
-				<li>User receives a confirmation message of modifications done to his list.</li>
-				<li>User can view their list items.</li>
-				<li>User can move his list items to the cart and vice-versa.</li>
+				<li>User can add and remove items to their cart.</li>
+				<li>User receives a confirmation message of modifications done to his cart.</li>
+				<li>User can view their cart items.</li>
+				<li>User can move his cart items to the cart and vice-versa.</li>
 			</ul>
 		</td>
 		<td>
@@ -77,7 +77,7 @@
 ## User Story 3
 <table>
 	<tr>
-		<th colspan="3">As a user, I want to be able to create an account</th>
+		<th colspan="3">Account Creation</th>
 	</tr>
 	<tr>
 		<td>
@@ -130,7 +130,7 @@
 	<tr>
 		<td colspan="3">
 			<strong>DESCRIPTION</strong><br>
-			As a user, a large range of payment methods (credit/debit card, PayPal, Gift Card, Apple/Google Pay, …) must be available. Also, the payment information of the user must be securely saved in the database, with no possible way of leakage as these are really sensitive data. Finally, the exact amount (subtotal, with taxes, shipping and miscellaneous fees, discounts if applicable)  must be deducted from the user’s payment method; nothing more , nothing less. 
+			As a user, a payment method must be available. Also, the payment information of the user must be securely saved in the database, with no possible way of leakage as these are really sensitive data. Finally, the exact amount (subtotal, with taxes, shipping and miscellaneous fees, discounts if applicable)  must be deducted from the user’s payment method; nothing more , nothing less. 
 		</td>
 	</tr>
 </table>
