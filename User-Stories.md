@@ -40,7 +40,7 @@
 ## User Story 2
 <table>
 	<tr>
-		<th colspan="3">Visual Appearance and Readability</th>
+		<th colspan="3">Web Browsing</th>
 	</tr>
 	<tr>
 		<td>
