@@ -87,3 +87,9 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 
 </details>
+<details><summary>Meeting 4 February 18 2022 @ 7:00</summary><br>
+
+**Discussion**
+- Update everyone on Github information from Sprint 1 feedback so it can be fixed
+
+</details>
