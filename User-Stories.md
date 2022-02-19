@@ -50,7 +50,7 @@
 		</td>
 		<td>
 			<strong>PRIORITY</strong><br>
-			Low (Needs basic design but can be improved later)<br><br><br><br>
+			High (Needs basic design but can be improved later)<br><br><br><br>
 		</td>
 		<td>
 			<strong>STORY POINTS</strong><br>
