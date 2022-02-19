@@ -115,5 +115,6 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - updated front end technology to be compatible with CSS
 - CSS-setup branch Pulled by Maria, Reviewed by Jay & Hilary and Merged by Aryan
 - addition of Milestones and User story references under issues
+- Team meeting minutes added to wiki
 
 </details>
