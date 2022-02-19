@@ -105,7 +105,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 **TODO**
 - Maria will work on design of site-wide style and headers & footers
 - Ariane will work on designing cart page layout
-- Jay will document risks, consequences and acceptance tests as well as browsing for content for products page
+- Jacques-Andre will document risks, consequences and acceptance tests as well as browsing for content for products page
 - Hilary will work on profile managements for users, admins and sellers
 - Aryan will work on product page layout implementation
 - Camille will work on browsing for available items
@@ -113,7 +113,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 **Progress**
 - updated front end technology to be compatible with CSS
-- CSS-setup branch Pulled by Maria, Reviewed by Jay & Hilary and Merged by Aryan
+- CSS-setup branch Pulled by Maria, Reviewed by Jacques-Andre & Hilary and Merged by Aryan
 - addition of Milestones and User story references under issues
 - Team meeting minutes added to wiki
 
