@@ -85,11 +85,35 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 <details><summary>Meeting 3 February 18 2022 @ 1:00</summary><br>
 
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
 
-</details>
-<details><summary>Meeting 4 February 18 2022 @ 7:00</summary><br>
+
+**Agenda**
+- Sprint 1 correction
+- Task assignments for sprint 2
+- Plans for sprint 3
 
 **Discussion**
-- Update everyone on Github information from Sprint 1 feedback so it can be fixed
+- Reference user stories to corresponding issues and subtasks
+- Add acceptance tests to user stories + Risk and consequences
+- Assign issues to others
+- This sprint's work will revolve around layout and design
+- Profile management will be broken down to three subtasks to give users, sellers and admins different levels of access 
+- Plan for next sprint: implementation of database functionalities
+
+**TODO**
+- Maria will work on design of product page layout as well as headers footers
+- Ariane will work on designing cart page layout
+- Jay will docuemtn risk and consequences and acceptance tests
+- Hilary willwork on profile managements for users, admins and sellers
+- Aryan will work on product page layout
+- Camille will work on gathering content for product page
+- Chloe will work on user creation and authentication
+
+**Progress**
+- updated front end technology to be compatible with CSS
+- CSS-setup branch Pulled by Maria, Reviewed by Jay & Hilary and Merged by Aryan
+- addition of Milestones and User story references under issues
 
 </details>
