@@ -1,3 +1,21 @@
+## General CSS for consistent styling
+
+Color palette for our website: 
+- RGB(0,0,255) -> royal blue
+- #05497B -> darker blue
+- RGB(127,173,216) -> light blue
+- White
+- Black
+- Red
+
+*Buttons should be in the royal blue button with white writing. When buttons are hovered they should turn light blue.
+*Most writing should be done in white except for prices & product description which should be black.
+*Sale items' prices are red.
+
+Font-family: Arial, Helvetica, sans-serif
+
+**Please see the homepage as a reference for styling.
+
 ## Home Page Design (includes header & footer)
 ![image](https://user-images.githubusercontent.com/78176331/154871873-a069ef7e-a85d-489e-a8a3-e0282bb51979.png)
 
