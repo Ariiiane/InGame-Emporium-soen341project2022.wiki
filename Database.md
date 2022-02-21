@@ -13,3 +13,6 @@ In your Laravel environment, run:
 
 ## Testing
 To test out basic database functionality, head to /products. From there, try adding the heart container product with the image path '/images/zelda/heart_container.png'
+
+## Adding products to local environment
+To add products to your local environment, simply run /docs/products.sql in your database. This will populate the products table with all necessary information.
