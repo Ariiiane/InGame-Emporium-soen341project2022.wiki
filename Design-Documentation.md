@@ -11,7 +11,7 @@ Color palette for our website:
 - Red
 
 Important info:
-- Buttons should be in the royal blue button with white writing. When buttons are hovered they should turn light blue.
+- Buttons should be in the royal blue button with white writing. When buttons or links are hovered they should turn light blue.
 - Most writing should be done in white except for prices & product description which should be black.
 - Sale items' prices are red.
 
