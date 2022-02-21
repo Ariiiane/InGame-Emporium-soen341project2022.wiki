@@ -18,7 +18,7 @@ Important info:
 **Please see the homepage as a reference for styling.
 
 ## Home Page Design (includes header & footer)
-![Design website](https://www.figma.com/file/4XPDvPyCuawwh4M6GDJXPJ/Design_SiteWide)
+[Design Website](https://www.figma.com/file/4XPDvPyCuawwh4M6GDJXPJ/Design_SiteWide)
 ![image](https://user-images.githubusercontent.com/78176331/154871873-a069ef7e-a85d-489e-a8a3-e0282bb51979.png)
 
 ## Product Page Design
