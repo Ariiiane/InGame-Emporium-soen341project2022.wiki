@@ -24,3 +24,7 @@ Important info:
 ## Product Page Design
 ![image](https://user-images.githubusercontent.com/78176331/154871896-61f92eda-8520-493d-8c4a-762a9264eec5.png)
 
+## User Profile Design
+[User Profile Designs](https://www.figma.com/file/dDHYYBk5bRA27o1gvHLxZ0/UserProfiles)
+![image](https://user-images.githubusercontent.com/69423500/155404709-e254c41c-ecc1-4526-9bc3-c600342ed2f3.png)
+
