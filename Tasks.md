@@ -58,7 +58,7 @@
 				<li>task breakdown for sprint 1</li>
 			</ul>
 		</td>
-		<td></td>
+		<td> Design of site-wide style featuring headers and footers.</td>
 		<td></td>
 		<td></td>
 	</tr>
@@ -69,7 +69,7 @@
 				<li>User story 3</li>
 			</ul>
 		</td>
-		<td></td>
+		<td>Designing the Cart page layout</td>
 		<td></td>
 		<td></td>
 	</tr>
@@ -85,7 +85,7 @@
 				<li>Team meeting minutes</li>
 			</ul>
 		</td>
-		<td></td>
+		<td>User login/register pages design and implementation</td>
 		<td></td>
 		<td></td>
 	</tr>
@@ -96,7 +96,7 @@
 				<li>User story 4</li>
 			</ul>
 		</td>
-		<td></td>
+		<td>Creating profile managements for users, admins and sellers.</td>
 		<td></td>
 		<td></td>
 	</tr>
@@ -107,7 +107,7 @@
 				<li>User story 2</li>
 			</ul>
 		</td>
-		<td></td>
+		<td>Creating browing pages for available items</td>
 		<td></td>
 		<td></td>
 	</tr>
@@ -118,7 +118,7 @@
 				<li>Description of the project</li>
 			</ul>
 		</td>
-		<td></td>
+		<td>Create product page layout implementation</td>
 		<td></td>
 		<td></td>
 	</tr>
@@ -133,7 +133,11 @@
 				<li>Issues</li>
 			</ul>
 		</td>
-		<td></td>
+		<td>
+			<ul>
+				<li>Document risks, consequences and acceptance tests</li>
+				<li>Brose for content to add in product pages</li>
+		</td>
 		<td></td>
 		<td></td>
 	</tr>
