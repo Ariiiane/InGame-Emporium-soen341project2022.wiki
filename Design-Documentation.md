@@ -28,3 +28,12 @@ Important info:
 [User Profile Designs](https://www.figma.com/file/dDHYYBk5bRA27o1gvHLxZ0/UserProfiles)
 ![image](https://user-images.githubusercontent.com/69423500/155404709-e254c41c-ecc1-4526-9bc3-c600342ed2f3.png)
 
+## Login Page Design
+![Login Page](https://user-images.githubusercontent.com/72828461/155431959-f5aefc06-d5a4-484e-84e8-ef56c81957c2.PNG)
+
+## Register Page Design
+![Register Page](https://user-images.githubusercontent.com/72828461/155431996-4aa9935c-a656-4e7c-bc6c-4abe9d12d58a.PNG)
+
+## User List Page Design
+![User List Page](https://user-images.githubusercontent.com/72828461/155432013-2c69d28c-baba-494a-bac8-404e1ea3f7a8.PNG)
+
