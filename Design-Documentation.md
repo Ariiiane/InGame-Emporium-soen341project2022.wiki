@@ -37,3 +37,7 @@ Important info:
 ## User List Page Design
 ![User List Page](https://user-images.githubusercontent.com/72828461/155432013-2c69d28c-baba-494a-bac8-404e1ea3f7a8.PNG)
 
+## Cart Page Design
+https://www.figma.com/proto/g3LHfg0plEptgJrcudl3oV/Cart-Page-Design?node-id=3%3A14&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=3%3A14
+![Capture](https://user-images.githubusercontent.com/53889883/156908632-f24b4e3b-b2ea-4686-8ff0-1820fc652b85.JPG)
+
