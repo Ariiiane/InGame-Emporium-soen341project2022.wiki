@@ -127,14 +127,19 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
 
 **Agenda**
-
+- Planning sprint 3 efforts
+- Plans for sprint 4
 
 **Decisions**
-
+- Assigning tasks to be worked on during March Break
 
 **TODO**
+- Implementing cart (user issues #19-#21); to be done by Ariane
+- Implementing user authentication and profile registration (user issue #17) to be done by Chloe
 
 </details>
+- cart implementation is referenced in three separate issues (issues #19, #20 and #21)
+- user authentication will implement user registration & login
 
 <details><summary>Discord Chat Meeting 7 March 4 2022 @ 12:00</summary><br>
 
@@ -142,12 +147,16 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
 
 **Progress**
-
+- browsing of items on a per department basis implemented
+- pull request for user authentication has been reviewed and change has been requested
 
 **Discussion**
-
+- code review has been requested by Jay and Aryan for Chloe to review.
+- Pull request for browsing items has been merged after review discussions between Aryan and Maria
 
 **TODO**
+- Ariane will continue work on issues #19-#21 (cart implementations)
+- Chloe will continue work on issue #17 (user authentication) 
 
 </details>
 
@@ -158,7 +167,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 
 **Agenda**
-
+- Demo of sprint 2 at Tutorial section
 
 **Discussion**
 
