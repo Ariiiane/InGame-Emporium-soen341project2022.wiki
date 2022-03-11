@@ -118,3 +118,55 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Team meeting minutes added to wiki
 
 </details>
+
+## Sprint 3
+
+<details><summary>Meeting 6 February 25 2022 @ 1:00</summary><br>
+
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
+
+**Agenda**
+
+
+**Decisions**
+
+
+**TODO**
+
+</details>
+
+<details><summary>Discord Chat Meeting 7 March 4 2022 @ 12:00</summary><br>
+
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
+
+**Progress**
+
+
+**Discussion**
+
+
+**TODO**
+
+</details>
+
+<details><summary>Meeting 8 March 11 2022 @ 1:00</summary><br>
+
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
+
+
+**Agenda**
+
+
+**Discussion**
+
+
+**TODO**
+
+
+**Progress**
+
+
+</details>
