@@ -7,10 +7,9 @@
 
 ## Sprint 2
 
-Plan for Sprint 3
+[Task Breakdown](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Task-Breakdown)
 
-Risks, Consequences & Countermesure
-
+Risks are in the issues.
 
 ## Sprint 3
 
