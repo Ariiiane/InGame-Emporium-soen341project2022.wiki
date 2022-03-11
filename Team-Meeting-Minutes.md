@@ -137,9 +137,11 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Implementing cart (user issues #19-#21); to be done by Ariane
 - Implementing user authentication and profile registration (user issue #17) to be done by Chloe
 
-</details>
+**Progress**
 - cart implementation is referenced in three separate issues (issues #19, #20 and #21)
 - user authentication will implement user registration & login
+
+</details>
 
 <details><summary>Discord Chat Meeting 7 March 4 2022 @ 12:00</summary><br>
 
