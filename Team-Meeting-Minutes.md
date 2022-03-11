@@ -175,7 +175,11 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 
 **TODO**
-
+- Add counter measures
+- Add negative acceptance tests
+- Expand checkout into two user stories
+- Put everything in issues and wiki (documentation wise)
+- Research php unit
 
 **Progress**
 
