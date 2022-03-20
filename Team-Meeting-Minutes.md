@@ -45,7 +45,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 <details><summary>Meeting 3 February 4 2022 @ 1:00</summary><br>
 
 **Attendees**
-Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi, Camille Granade
 
 **Agenda**
 - Discussion sprint 2 
@@ -86,7 +86,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 <details><summary>Meeting 4 February 18 2022 @ 1:00</summary><br>
 
 **Attendees**
-Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi, Camille Granade
 
 
 **Agenda**
@@ -124,7 +124,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 <details><summary>Meeting 6 February 25 2022 @ 1:00</summary><br>
 
 **Attendees**
-Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi, Camille Granade
 
 **Agenda**
 - Planning sprint 3 efforts
@@ -165,7 +165,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 <details><summary>Meeting 8 March 11 2022 @ 1:00</summary><br>
 
 **Attendees**
-Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi, Camille Granade
 
 
 **Agenda**
