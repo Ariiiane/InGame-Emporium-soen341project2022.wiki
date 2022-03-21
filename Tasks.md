@@ -133,7 +133,7 @@
 			</ul>
 		</td>
 		<td>Create product page layout implementation</td>
-		<td></td>
+		<td>Unit Testing and PHP Unit</td>
 		<td></td>
 	</tr>
 	<tr>
