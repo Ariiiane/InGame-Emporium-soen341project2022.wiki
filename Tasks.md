@@ -68,7 +68,7 @@
 			</ul>
 		</td>
 		<td> Design of site-wide style featuring headers and footers.</td>
-		<td></td>
+		<td>Fix problems from Sprint 2</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -79,7 +79,7 @@
 			</ul>
 		</td>
 		<td>Designing the Cart page layout</td>
-		<td></td>
+		<td>Implementation of the cart</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -95,7 +95,7 @@
 			</ul>
 		</td>
 		<td>User login/register pages design and implementation</td>
-		<td></td>
+		<td>Login/register implementation</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -116,7 +116,7 @@
 				<li>User story 2</li>
 			</ul>
 		</td>
-		<td>Creating browing pages for available items</td>
+		<td>Creating browsing pages for available items</td>
 		<td></td>
 		<td></td>
 	</tr>
@@ -147,7 +147,7 @@
 				<li>Document risks, consequences and acceptance tests</li>
 				<li>Brose for content to add in product pages</li>
 		</td>
-		<td></td>
+		<td>Unit Testing and PHP Unit</td>
 		<td></td>
 	</tr>
 </table>
