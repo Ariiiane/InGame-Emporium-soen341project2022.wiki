@@ -111,7 +111,7 @@
 			</ul>
 		</td>
 		<td>Creating profile managements for users, admins and sellers.</td>
-		<td></td>
+		<td>Implementation manage user profile</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -122,7 +122,7 @@
 			</ul>
 		</td>
 		<td>Creating browsing pages for available items</td>
-		<td></td>
+		<td>Implementation manage user profile</td>
 		<td></td>
 	</tr>
 	<tr>
