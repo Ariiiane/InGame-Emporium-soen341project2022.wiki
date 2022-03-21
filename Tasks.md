@@ -68,7 +68,12 @@
 			</ul>
 		</td>
 		<td> Design of site-wide style featuring headers and footers.</td>
-		<td>Fix problems from Sprint 2</td>
+		<td>Documentation (Fix problems from Sprint 2):<br>
+			<ul>
+				<li>Negative Acceptance tests</li>
+                                <li>Countermesures</li>
+                                <li>New feature into two user stories</li>
+			</ul></td>
 		<td></td>
 	</tr>
 	<tr>
