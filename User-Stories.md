@@ -11,7 +11,7 @@
 				<li>User receives a confirmation message of modifications done to his cart.</li>
 				<li>User can view their cart items.</li>
 			</ul>
-                       <strong>ACCEPTANCE TEST</strong><br>
+                       <strong>NEGATIVE ACCEPTANCE TEST</strong><br>
 			<ul>
 				<li>User can add and remove items to their cart.</li>
 				<li>User receives a confirmation message of modifications done to his cart.</li>
@@ -53,6 +53,12 @@
 				<li>Users are easily able to find the pages and items they need.</li>
 				<li>Users are able to feel familiar with a standardized appearance throughout the website.</li>
 			</ul>
+                       <strong>NEGATIVE ACCEPTANCE TEST</strong><br>
+			<ul>
+				<li>User can add and remove items to their cart.</li>
+				<li>User receives a confirmation message of modifications done to his cart.</li>
+				<li>User can view their cart items.</li>
+			</ul>
 		</td>
 		<td>
 			<strong>PRIORITY</strong><br>
@@ -89,6 +95,12 @@
 				<li>User is able to create an account, with an email and a password.</li>
 				<li>User is able to log off and login to their account.</li>
 			</ul>
+                        <strong>NEGATIVE ACCEPTANCE TEST</strong><br>
+			<ul>
+				<li>User can add and remove items to their cart.</li>
+				<li>User receives a confirmation message of modifications done to his cart.</li>
+				<li>User can view their cart items.</li>
+			</ul>
 		</td>
 		<td>
 			<strong>PRIORITY</strong><br>
@@ -119,6 +131,12 @@
 				<li>User is able to register securely their payment method.</li>
 				<li>User pay securely the exact total amount.</li>
 				<li>Several payment methods may be suggested to the user and perfectly and securely implemented.</li>
+			</ul>
+                        <strong>NEGATIVE ACCEPTANCE TEST</strong><br>
+			<ul>
+				<li>User can add and remove items to their cart.</li>
+				<li>User receives a confirmation message of modifications done to his cart.</li>
+				<li>User can view their cart items.</li>
 			</ul>
 		</td>
 		<td>
