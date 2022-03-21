@@ -172,6 +172,8 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Demo of sprint 2 at Tutorial section
 
 **Discussion**
+- Focus on mainly finishing the implementation of login/signup and add to cart.
+- Fix what was missing in sprint 2.
 
 
 **TODO**
@@ -182,6 +184,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 - Research php unit
 
 **Progress**
+- login and sign up pages + add to cart pr are made but have to be fixed to be merged.
 
 
 </details>
