@@ -13,9 +13,9 @@
 			</ul>
                        <strong>NEGATIVE ACCEPTANCE TEST</strong><br>
 			<ul>
-				<li>User can add and remove items to their cart.</li>
-				<li>User receives a confirmation message of modifications done to his cart.</li>
-				<li>User can view their cart items.</li>
+				<li>User cannot add items to their cart when clicking the "add to cart" button.</li>
+				<li>User cannot remove items from their cart when clicking the "remove" button.</li>
+				<li>User cannot view their cart items.</li>
 			</ul>
 		</td>
 		<td>
@@ -55,9 +55,8 @@
 			</ul>
                        <strong>NEGATIVE ACCEPTANCE TEST</strong><br>
 			<ul>
-				<li>User can add and remove items to their cart.</li>
-				<li>User receives a confirmation message of modifications done to his cart.</li>
-				<li>User can view their cart items.</li>
+				<li>User cannot view items available for purchase.</li>
+				<li>User cannot find the page they are looking for (i.e sign up/login, etc).</li>
 			</ul>
 		</td>
 		<td>
@@ -97,9 +96,9 @@
 			</ul>
                         <strong>NEGATIVE ACCEPTANCE TEST</strong><br>
 			<ul>
-				<li>User can add and remove items to their cart.</li>
-				<li>User receives a confirmation message of modifications done to his cart.</li>
-				<li>User can view their cart items.</li>
+				<li>User cannot create an account with their information.</li>
+				<li>User cannot login into their account.</li>
+				<li>User cannot logoff from their account.</li>
 			</ul>
 		</td>
 		<td>
@@ -129,14 +128,16 @@
 			<strong>ACCEPTANCE TEST</strong><br>
 			<ul>
 				<li>User is able to register securely their payment method.</li>
-				<li>User pay securely the exact total amount.</li>
+                                <li>User can see the exact total amount that needs to be paid.</li>
+                                <li>User can see all the information related to the order.</li>
 				<li>Several payment methods may be suggested to the user and perfectly and securely implemented.</li>
 			</ul>
                         <strong>NEGATIVE ACCEPTANCE TEST</strong><br>
 			<ul>
-				<li>User can add and remove items to their cart.</li>
-				<li>User receives a confirmation message of modifications done to his cart.</li>
-				<li>User can view their cart items.</li>
+				<li>User cannot select payment methods.</li>
+                                <li>User cannot see the exact total amount that needs to be paid.</li>
+				<li>User cannot see all the information related to the order.</li>
+				<li>User cannot enter their payment details to checkout.</li>
 			</ul>
 		</td>
 		<td>
@@ -151,7 +152,10 @@
 	<tr>
 		<td colspan="3">
 			<strong>DESCRIPTION</strong><br>
-			As a user, a payment method must be available. Also, the payment information of the user must be securely saved in the database, with no possible way of leakage as these are really sensitive data. Finally, the exact amount (subtotal, with taxes, shipping and miscellaneous fees, discounts if applicable)  must be deducted from the user’s payment method; nothing more , nothing less. 
+			As a customer, I want to be able to checkout (buy) all the items in my cart, and get all the information associated with the 
+                        order. This information includes delivery address (which I predefined in my profile), shipping information, items, total cost, 
+                        order ID (confirmation).
+                        As a user I want to be able to select between two payment methods (credit or debit) when checking out items
 		</td>
 	</tr>
 </table>
