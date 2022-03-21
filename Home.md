@@ -8,4 +8,4 @@
 - [User Stories](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/User-Stories)
 - [Database](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Database)
 - [Laravel Project Setup](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Laravel-Project-setup)
-- [Risks & Countermeasures](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Laravel-Project-setup)
+- [Risks & Countermeasures](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Risks-&-Countermeasures)
