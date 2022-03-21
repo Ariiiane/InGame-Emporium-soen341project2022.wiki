@@ -11,6 +11,12 @@
 				<li>User receives a confirmation message of modifications done to his cart.</li>
 				<li>User can view their cart items.</li>
 			</ul>
+                       <strong>ACCEPTANCE TEST</strong><br>
+			<ul>
+				<li>User can add and remove items to their cart.</li>
+				<li>User receives a confirmation message of modifications done to his cart.</li>
+				<li>User can view their cart items.</li>
+			</ul>
 		</td>
 		<td>
 			<strong>PRIORITY</strong><br>
