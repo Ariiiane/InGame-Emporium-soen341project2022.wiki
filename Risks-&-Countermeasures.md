@@ -5,6 +5,7 @@ Risks:
 - Must ensure that an instance of the database is always live, as all items are dynamically generated (via database), and the page could display nothing in case of failure.
 
 Countermeasures:
+- Perform database testing.
 
 ## Managing your profile #29
 
@@ -14,3 +15,6 @@ Risks:
 - Cannot allow users (of any kind) to manipulate certain data through the forms (ie primary or foreign keys).
 
 Countermeasures:
+- Hashing passwords
+- Penetration tests (prevent SQL injection)
+
