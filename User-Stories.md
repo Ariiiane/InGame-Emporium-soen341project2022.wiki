@@ -43,6 +43,7 @@
 </table>
 
 ## User Story 2
+[Browsing Issue](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/9)
 <table>
 	<tr>
 		<th colspan="3">Web Browsing</th>
@@ -99,6 +100,7 @@ Countermeasures:
 Risk Importance: High
 
 ## User Story 3
+[Authentication Issue](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/pull/46)
 <table>
 	<tr>
 		<th colspan="3">Account Creation</th>
