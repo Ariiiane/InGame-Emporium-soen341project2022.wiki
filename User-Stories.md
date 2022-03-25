@@ -191,7 +191,47 @@ Risk Importance: High
 </table>
 
 ## User Story 5
-[Sellers Ad Issues](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/25)
+[Sellers Ad Issues](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/52)
+<table>
+	<tr>
+		<th colspan="3">Sellers Ad</th>
+	</tr>
+	<tr>
+		<td>
+			<strong>ACCEPTANCE TEST</strong><br>
+			<ul>
+				<li>User is able to register securely their payment method.</li>
+                                <li>User can see the exact total amount that needs to be paid.</li>
+                                <li>User can see all the information related to the order.</li>
+				<li>Several payment methods may be suggested to the user and perfectly and securely implemented.</li>
+			</ul>
+                        <strong>NEGATIVE ACCEPTANCE TEST</strong><br>
+			<ul>
+				<li>User cannot select payment methods.</li>
+                                <li>User cannot see the exact total amount that needs to be paid.</li>
+				<li>User cannot see all the information related to the order.</li>
+				<li>User cannot enter their payment details to checkout.</li>
+			</ul>
+		</td>
+		<td>
+			<strong>PRIORITY</strong><br>
+			Low (This feature must be added at the end as it cannot be implemented if the other features are still pending)<br><br><br><br>
+		</td>
+		<td>
+			<strong>STORY POINTS</strong><br>
+			9<br><br><br><br><br>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="3">
+			<strong>DESCRIPTION</strong><br>
+			
+		</td>
+	</tr>
+</table>
+
+## User Story 6
+[Managing Profiles](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/29)
 <table>
 	<tr>
 		<th colspan="3">Sellers Ad</th>
