@@ -215,6 +215,7 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 
 </details>
+
 ## Sprint 4
 
 <details><summary>Meeting 8 March 25 2022 @ 12:00</summary><br>
