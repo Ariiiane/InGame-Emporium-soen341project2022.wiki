@@ -5,9 +5,13 @@
 
 [Task Breakdown](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Task-Breakdown)
 
+[Meeting Minutes](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Team-Meeting-Minutes#sprint-1)
+
 ## Sprint 2
 
 [Task Breakdown](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Task-Breakdown)
+
+[Meeting Minutes](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Team-Meeting-Minutes#sprint-2)
 
 Risks are in the issues.
 
@@ -18,5 +22,7 @@ Risks are in the issues.
 [Risks & Countermeasures](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Risks-&-Countermeasures)
 
 [Unit Testing](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Unit-Testing)
+
+[Meeting Minutes](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Team-Meeting-Minutes#sprint-3)
 
 ## Sprint 4
