@@ -84,6 +84,20 @@
 	</tr>
 </table>
 
+Browsing for available items #9
+
+Risks:
+- Must ensure accuracy of inventory data, and that inventory is only updated after checkout stage, not browsing.
+- Must ensure that an instance of the database is always live, as all items are dynamically generated (via database), and the page could display nothing in case of failure.
+
+Consequences:
+- Loss of sales and customers.
+
+Countermeasures:
+- Perform database testing.
+
+Risk Importance: High
+
 ## User Story 3
 <table>
 	<tr>
