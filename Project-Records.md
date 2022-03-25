@@ -11,9 +11,9 @@
 
 [Task Breakdown](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Task-Breakdown)
 
-[Meeting Minutes](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Team-Meeting-Minutes#sprint-2)
-
 Risks are in the issues.
+
+[Meeting Minutes](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Team-Meeting-Minutes#sprint-2)
 
 ## Sprint 3
 
