@@ -1,7 +1,9 @@
-## User Story 1 [](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/21)
+## User Story 1 
+[link](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/21)
 <table>
 	<tr>
-		<th colspan="3">Cart</th>
+		<th colspan="3">Cart
+</th>
 	</tr>
 	<tr>
 		<td>
