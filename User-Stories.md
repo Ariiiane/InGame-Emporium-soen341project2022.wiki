@@ -1,5 +1,5 @@
 ## User Story 1 
-[link](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/21)
+[Cart](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/21)
 <table>
 	<tr>
 		<th colspan="3">Cart
@@ -121,6 +121,8 @@
 </table>
 
 ## User Story 4
+[Checkout](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/25)
+[Payment](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49)
 <table>
 	<tr>
 		<th colspan="3">Checkout and Payment</th>
