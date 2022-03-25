@@ -189,4 +189,56 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 </details>
 
+<details><summary>Meeting 8 March 17 2022 @ 8:00</summary><br>
+
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi, Camille Granade
+
+
+**Agenda**
+- Testing & follow-ups
+
+**Discussion**
+- Discussion on unit testing; explanation on how to implement them continuously moving forward. 
+
+
+**TODO**
+- Finalize managing profiles.
+- Start working on new user story.
+- Implement product pages.
+- Bug fixes.
+
+**Progress**
+- Issues from sprint 2 are fixed.
+- Unit testing finalized.
+- New User story (checkout)
+
+
+</details>
 ## Sprint 4
+
+<details><summary>Meeting 8 March 25 2022 @ 12:00</summary><br>
+
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi, Camille Granade
+
+
+**Agenda**
+- Sprint 4 and presentation.
+
+**Discussion**
+- Discussion on lasts implementations for the final presentation. 
+
+
+**TODO**
+- Finalize managing profiles.
+- Work on new user story.
+- Implement product pages.
+- Bug fixes.
+
+**Progress**
+- Started new user story
+- Finished sprint 3
+
+
+</details>
