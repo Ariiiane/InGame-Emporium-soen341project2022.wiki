@@ -85,17 +85,27 @@
 	</tr>
 </table>
 
-Browsing for available items #9
+<table>
+	<tr>
+		<th colspan="3">Risks and Countermeasures</th>
+	</tr>
+	<tr>
+		<th colspan="2">Risks</th>
+		<td>
+			<li>Must ensure accuracy of inventory data, and that inventory is only updated after checkout stage, not browsing.</li>
+			<li>Must ensure that an instance of the database is always live, as all items are dynamically generated (via database), and the page could display nothing in case of failure.</li>
+		</td>
+	</tr>
+	<tr>
+		<th colspan="2">Consequences</th>
+		<td><li>Loss of sales and customers.</li></td>
+	</tr>
+	<tr>
+		<th colspan="2">Countermeasures</th>
+		<td><li>Perform database testing.</li></td>
+	</tr>
 
-Risks:
-- Must ensure accuracy of inventory data, and that inventory is only updated after checkout stage, not browsing.
-- Must ensure that an instance of the database is always live, as all items are dynamically generated (via database), and the page could display nothing in case of failure.
-
-Consequences:
-- Loss of sales and customers.
-
-Countermeasures:
-- Perform database testing.
+</table>
 
 Risk Importance: High
 
