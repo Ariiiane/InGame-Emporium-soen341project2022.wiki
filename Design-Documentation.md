@@ -41,3 +41,8 @@ Important info:
 https://www.figma.com/proto/g3LHfg0plEptgJrcudl3oV/Cart-Page-Design?node-id=3%3A14&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=3%3A14
 ![Capture](https://user-images.githubusercontent.com/53889883/156908632-f24b4e3b-b2ea-4686-8ff0-1820fc652b85.JPG)
 
+## Checkout and Payment Page Design
+[Checkout&Payment Design](https://www.figma.com/file/zW9MDJIdaIivVHnZHpKaRm/Design_SiteWide-(Copy)?node-id=201%3A42)
+![image](https://user-images.githubusercontent.com/78176331/160880931-9f8298c6-db8d-4508-94f4-38cb967a47cd.png)
+![image](https://user-images.githubusercontent.com/78176331/160880978-ccd15760-aa43-4d6d-bb63-348bfc346792.png)
+
