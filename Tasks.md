@@ -46,7 +46,20 @@
 	</tr>
 	<tr>
 		<td>Sprint 4<br>Apr 8</td>
-		<td></td>
+		<td>
+			<ol>
+				<li>Implementation of all the core features listed above is required. </li>
+				<li>For the core feature 3, if a product is removed or modified by the seller and if a user has added it to cart the item should be removed/modified in the user’s cart too</li>
+				<li>For the core feature 4, managing profile to be implemented from all the 3 users(Admin, User and Seller)</li>
+				<li>Documentation and implementation of additional features with proper labeling and references</li>
+				<li>All planned milestones achieved</li>
+				<li>Update the meetings minutes</li>
+				<li>Organize the final structure of your repository in GitHub</li>
+				<li>Show acceptance tests for all the features</li>
+				<li>Conduct the automation testing and show the results and the integration work</li>
+				<li>Test your coding in any testing framework eg. FindBugs</li>
+			</ol>
+		</td>
 	</tr>
 </table>
 
@@ -73,7 +86,8 @@
 				<li>Negative Acceptance tests + Countermeasures</li>
                                 <li>New feature into two user stories</li>
 			</ul></td>
-		<td></td>
+		<td>Finalize user checkout functionality
+		</td>
 	</tr>
 	<tr>
 		<td>Ariane Drouin</td>
@@ -100,7 +114,12 @@
 		</td>
 		<td>User login/register pages design and implementation</td>
 		<td>Login/register implementation</td>
-		<td></td>
+		<td>
+			<ul>
+				<li>Fix bug in authentication and creation</li>
+				<li>Enhancement to add option to choose role in sign up</li>
+			</ul>
+		</td>
 	</tr>
 	<tr>
 		<td>Mylene Fotso Tsafack</td>
@@ -111,7 +130,7 @@
 		</td>
 		<td>Creating profile managements for users, admins and sellers.</td>
 		<td>Implementation manage user profile</td>
-		<td></td>
+		<td>Implement and finalize manage user profile functionality</td>
 	</tr>
 	<tr>
 		<td>Camille Granade</td>
@@ -122,7 +141,7 @@
 		</td>
 		<td>Creating browsing pages for available items</td>
 		<td>Implementation manage user profile</td>
-		<td></td>
+		<td>Implement and finalize manage user profile functionality</td>
 	</tr>
 	<tr>
 		<td>Aryan Shirazi</td>
@@ -152,7 +171,12 @@
 				<li>Brose for content to add in product pages</li>
 		</td>
 		<td>Unit Testing and PHP Unit</td>
-		<td></td>
+		<td>
+			<ul>
+				<li>Implement checkout page layout</li>
+				<li>Implement checkout page funcitonality</li>
+			</ul>
+		</td>
 	</tr>
 </table>
 	
