@@ -135,13 +135,14 @@ Risk Importance: High
 		</td>
 		<td>
 			<strong>STORY POINTS</strong><br>
-			4<br><br><br>
+			21<br><br><br>
 		</td>
 	</tr>
 	<tr>
 		<td colspan="3">
 			<strong>DESCRIPTION</strong><br>
 			As a user, there is always the possibility of creating an account on the website. If the user already has an account he can login into his account and if the user is logged in he can log out whenever he wants.
+
 		</td>
 	</tr>
 </table>
