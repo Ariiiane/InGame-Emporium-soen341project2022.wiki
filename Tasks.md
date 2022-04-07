@@ -157,7 +157,12 @@
 		</td>
 		<td>Create product page layout implementation</td>
 		<td>Unit Testing and PHP Unit</td>
-		<td>Sellers ad and Implement individual product pages</td>
+		<td>
+                        <ul>
+				<li>Seller's ad</li>
+                                <li>Individual product pages</li>
+			</ul>
+                </td>
 	</tr>
 	<tr>
 		<td>Jacques-Andre Roebuck</td>
