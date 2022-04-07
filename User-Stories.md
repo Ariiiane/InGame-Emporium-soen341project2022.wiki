@@ -198,7 +198,7 @@
                 <li>#6 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/6'>Design product page layout</a> (3 points)</li>
                 <li>#7 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/7'>Implement product pages</a> (5 points)</li>
                 <li>#8 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/8'>Gather content for product pages</a> (5 points)</li>
-                <li>#51 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/51'>Implement individual product pages/a> (5 points)</li>
+                <li>#51 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/51'>Implement individual product pages</a> (5 points)</li>
             </ul>
         </td>
     </tr>
