@@ -86,7 +86,12 @@
 				<li>Negative Acceptance tests + Countermeasures</li>
                                 <li>New feature into two user stories</li>
 			</ul></td>
-		<td>Finalize user checkout functionality
+		<td>
+<ul>
+				<li>Finalize user payment functionality</li>
+                                <li>Fix organize wiki</li>
+                               <li>Powerpoint</li>
+			</ul>
 		</td>
 	</tr>
 	<tr>
@@ -98,7 +103,7 @@
 		</td>
 		<td>Designing the Cart page layout</td>
 		<td>Implementation of the cart</td>
-		<td></td>
+		<td> </td>
 	</tr>
 	<tr>
 		<td>Chloe Hei Yu Law</td>
@@ -152,7 +157,7 @@
 		</td>
 		<td>Create product page layout implementation</td>
 		<td>Unit Testing and PHP Unit</td>
-		<td></td>
+		<td>Sellers ad and Implement individual product pages</td>
 	</tr>
 	<tr>
 		<td>Jacques-Andre Roebuck</td>
@@ -175,6 +180,7 @@
 			<ul>
 				<li>Implement checkout page layout</li>
 				<li>Implement checkout page funcitonality</li>
+                                <li>Implement admin profile</li>
 			</ul>
 		</td>
 	</tr>
