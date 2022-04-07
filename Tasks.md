@@ -135,7 +135,7 @@
 		</td>
 		<td>Creating profile managements for users, admins and sellers.</td>
 		<td>Implementation manage user profile</td>
-		<td>Implement and finalize manage user profile functionality</td>
+		<td>Implement and finalize manage user profile functionality (sellers, buyers, admin)</td>
 	</tr>
 	<tr>
 		<td>Camille Granade</td>
@@ -146,7 +146,7 @@
 		</td>
 		<td>Creating browsing pages for available items</td>
 		<td>Implementation manage user profile</td>
-		<td>Implement and finalize manage user profile functionality</td>
+		<td>Implement and finalize manage user profile functionality (sellers, buyers, admin)</td>
 	</tr>
 	<tr>
 		<td>Aryan Shirazi</td>
@@ -185,7 +185,7 @@
 			<ul>
 				<li>Implement checkout page layout</li>
 				<li>Implement checkout page funcitonality</li>
-                                <li>Implement admin profile</li>
+                                <li>Continuous Integration</li>
 			</ul>
 		</td>
 	</tr>
