@@ -243,3 +243,32 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 
 </details>
+
+<details><summary>Meeting 9 April 7 2022 @ 10:00</summary><br>
+
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi, Camille Granade
+
+
+**Agenda**
+- Sprint 4 and presentation.
+
+**Discussion**
+- Discussion on lasts implementations for the final presentation. 
+
+
+
+**TODO**
+- Finalize managing profiles.
+- Work on presentation.
+- Organize github
+
+**Progress**
+- Started presentation
+- Implemented individual product pages
+- Implemented sellers ad
+- Authentication bug fixed + role option at sign up is added
+
+
+
+</details>
