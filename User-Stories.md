@@ -529,13 +529,18 @@
     <tr>
         <td colspan="4">
             <strong>CONSEQUENCES</strong>
-            <p></p>
+            <ul>
+                <li>Loss of confidentialy, customers & sales.</li>
+            </ul>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>COUNTERMEASURES</strong>
-            <p></p>
+            <ul>
+                <li>Hashing passwords</li>
+                <li>Penetration tests (prevent SQL injection)</li
+            </ul>
         </td>
     </tr>
     <tr>
