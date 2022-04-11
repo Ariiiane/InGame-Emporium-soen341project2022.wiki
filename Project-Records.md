@@ -29,3 +29,4 @@ Risks are in the User Stories.
 [Unit Testing](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Unit-Testing)
 
 [Meeting Minutes](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/Team-Meeting-Minutes#sprint-3)
+[Presentation](https://docs.google.com/presentation/d/1SwPkOeu8jGlm-JFl7XTbUMOg0nOGQAdB8o4Aw2lWr5k/edit?usp=sharing)
