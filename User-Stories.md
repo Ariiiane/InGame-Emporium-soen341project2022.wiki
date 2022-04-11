@@ -492,7 +492,7 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Medium</td>
-        <td><strong>STORY POINTS</strong>: 27</td>
+        <td><strong>STORY POINTS</strong>: 30</td>
     </tr>
     <tr>
         <td colspan="4">
