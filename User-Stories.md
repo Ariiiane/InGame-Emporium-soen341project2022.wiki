@@ -450,7 +450,10 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Medium</td>
-        <td><strong>STORY POINTS</strong>: 30</td>
+        <td><strong>STORY POINTS</strong>: 30
+<br>
+<strong>EXPLANATION</strong>: This relates to different users' information to be stored into the database. For each role, there is a different access to pages from the website.
+</td>
     </tr>
     <tr>
         <td colspan="4">
