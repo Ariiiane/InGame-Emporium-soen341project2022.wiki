@@ -34,7 +34,7 @@
 
 [Presentation](https://docs.google.com/presentation/d/1SwPkOeu8jGlm-JFl7XTbUMOg0nOGQAdB8o4Aw2lWr5k/edit?usp=sharing)
 
-[Presentation Video](https://user-images.githubusercontent.com/72828461/163045261-236bf2ff-cb0b-4428-a0d2-0f47e0e68ac8.mp4)
+[Presentation Video](https://user-images.githubusercontent.com/72828461/163048144-cc41cfd7-cac3-4615-972c-4fbab5cfe134.mp4)
 
 [User Stories](https://github.com/Ariiiane/InGame-Emporium-soen341project2022/wiki/User-Stories)
 
