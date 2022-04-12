@@ -15,7 +15,7 @@
         <td><strong>PRIORITY</strong>: Medium</td>
         <td><strong>STORY POINTS</strong>: 10 
 <br>
-         <strong>EXPLANATION</strong>:This user story relates to different operations that are stored in the database.
+         <strong>EXPLANATION</strong>: This user story relates to different operations that are stored in the database.
         </td>
     </tr>
     <tr>
@@ -92,7 +92,10 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: High</td>
-        <td><strong>STORY POINTS</strong>: 18</td>
+        <td><strong>STORY POINTS</strong>: 8
+<br>
+        <strong>EXPLANATION</strong>: This relates to creating and designing a nice interface for the user but still includes product information which is stored in the database.
+        </td>
     </tr>
     <tr>
         <td colspan="4">
@@ -170,7 +173,10 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: High</td>
-        <td><strong>STORY POINTS</strong>: 23</td>
+        <td><strong>STORY POINTS</strong>: 8
+<br>
+        <strong>EXPLANATION</strong>: This relates to creating forms for login and register but still includes database.
+</td>
     </tr>
     <tr>
         <td colspan="4">
@@ -239,16 +245,17 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Low</td>
-        <td><strong>STORY POINTS</strong>: 16</td>
+        <td><strong>STORY POINTS</strong>: 3
+<br>
+        <strong>EXPLANATION</strong>: This relates to saving the customers information and the total amount to be paid.
+</td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>ACCEPTANCE TEST</strong>
             <ul>
-				<li>User is able to register securely their payment method.</li>
                 <li>User can see the exact total amount that needs to be paid.</li>
                 <li>User can see all the information related to the order.</li>
-				<li>Several payment methods may be suggested to the user and perfectly and securely implemented.</li>
 			</ul>
         </td>
     </tr>
@@ -256,10 +263,8 @@
         <td colspan="4">
             <strong>NEGATIVE ACCEPTANCE TEST</strong>
             <ul>
-				<li>User cannot select payment methods.</li>
                 <li>User cannot see the exact total amount that needs to be paid.</li>
 				<li>User cannot see all the information related to the order.</li>
-				<li>User cannot enter their payment details to checkout.</li>
 			</ul>
         </td>
     </tr>
@@ -308,18 +313,25 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Low</td>
-        <td><strong>STORY POINTS</strong>: 5</td>
+        <td><strong>STORY POINTS</strong>: 2
+<br>
+        <strong>EXPLANATION</strong>: This relates to saving the customers card information.
+</td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>ACCEPTANCE TEST</strong>
-            <p></p>
+            <p>
+<li>User is able to register securely their payment method.</li>
+				<li>Several payment methods may be suggested to the user and perfectly and securely implemented.</li>
+</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>NEGATIVE ACCEPTANCE TEST</strong>
-            <p></p>
+            <p><li>User cannot enter their payment details to checkout.</li>
+	<li>User cannot select payment methods.</li></p>
         </td>
     </tr>
     <tr>
