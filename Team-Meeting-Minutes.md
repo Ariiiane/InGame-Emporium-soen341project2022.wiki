@@ -272,3 +272,28 @@ Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuc
 
 
 </details>
+
+<details><summary>Meeting 10 April 11 2022 @ 10:00</summary><br>
+
+**Attendees**
+Ariane Drouin, Maria Fernanda Rivas, Mylène Fotso Tsafack, Jacques-Andre Roebuck, Chloe Hei Yu Law, Aryan Shirazi, Camille Granade
+
+
+**Agenda**
+- Final review before presentation.
+
+**Discussion**
+- Presentation.
+
+**TODO**
+- Video creation/submission.
+- Organize github (last minute details)
+- sellers ad + payment info into database
+
+**Progress**
+- Finished Powerpoint
+- Fixed bugs/errors
+- Finished managing profiles
+
+
+</details>
