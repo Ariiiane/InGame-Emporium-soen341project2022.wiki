@@ -375,21 +375,22 @@
     <tr>
         <td colspan="4">
             <strong>DESCRIPTION</strong>
-            <p></p>
+            <p>As a seller, I want to be able to post special promotions. The promotions need to be eye-catching for the customer.</p>
         </td>
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Low</td>
-        <td><strong>STORY POINTS</strong>: 5</td>
+        <td><strong>STORY POINTS</strong>: 5
+<br>
+<strong>EXPLANATION</strong>: This user story involves the sellers to be able to post special promotions (display + database).
+</td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>ACCEPTANCE TEST</strong>
             <ul>
-				<li>User is able to register securely their payment method.</li>
-                <li>User can see the exact total amount that needs to be paid.</li>
-                <li>User can see all the information related to the order.</li>
-				<li>Several payment methods may be suggested to the user and perfectly and securely implemented.</li>
+				<li>Seller is able to post their items that are on special.</li>
+                <li>Seller is able to remove or update their items that are on special.</li>
 			</ul>
         </td>
     </tr>
@@ -397,29 +398,27 @@
         <td colspan="4">
             <strong>NEGATIVE ACCEPTANCE TEST</strong>
             <ul>
-				<li>User cannot select payment methods.</li>
-                <li>User cannot see the exact total amount that needs to be paid.</li>
-				<li>User cannot see all the information related to the order.</li>
-				<li>User cannot enter their payment details to checkout.</li>
+				<li>Seller is not able to post their items that are on special.</li>
+                <li>Seller is not able to remove or update their items that are on special.</li>
 			</ul>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>RISKS</strong>
-            <p></p>
+            <p>Not enough space to display the promotions.</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>CONSEQUENCES</strong>
-            <p></p>
+            <p>Loss of sellers since they want a better website. Loss of sales as there are less products available. </p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>COUNTERMEASURES</strong>
-            <p></p>
+            <p>Testing.</p>
         </td>
     </tr>
     <tr>
