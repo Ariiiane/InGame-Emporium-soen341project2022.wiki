@@ -60,10 +60,10 @@
         <td colspan="4">
             <strong>TASKS</strong>
             <ul>
-                <li>#18 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/18'>Design cart page</a> (3 points)</li>
-                <li>#19 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/19'>Implement cart page layout</a> (5 points)</li>
-                <li>#20 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/20'>Implement cart functionality</a> (8 points)</li>
-                <li>#61 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/61'>A user that is not logged in can proceed to checkout</a> (2 points)</li>
+                <li>#18 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/18'>Design cart page</a> (1 points)</li>
+                <li>#19 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/19'>Implement cart page layout</a> (1 points)</li>
+                <li>#20 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/20'>Implement cart functionality</a> (5 points)</li>
+                <li>#61 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/61'>A user that is not logged in can proceed to checkout</a> (3 points)</li>
             </ul>
         </td>
     </tr>
@@ -141,10 +141,10 @@
         <td colspan="4">
             <strong>TASKS</strong>
             <ul>
-                <li>#6 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/6'>Design product page layout</a> (3 points)</li>
-                <li>#7 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/7'>Implement product pages</a> (5 points)</li>
-                <li>#8 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/8'>Gather content for product pages</a> (5 points)</li>
-                <li>#51 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/51'>Implement individual product pages</a> (5 points)</li>
+                <li>#6 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/6'>Design product page layout</a> (1 points)</li>
+                <li>#7 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/7'>Implement product pages</a> (3 points)</li>
+                <li>#8 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/8'>Gather content for product pages</a> (2 points)</li>
+                <li>#51 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/51'>Implement individual product pages</a> (2 points)</li>
             </ul>
         </td>
     </tr>
@@ -219,11 +219,11 @@
         <td colspan="4">
             <strong>TASKS</strong>
             <ul>
-                <li>#14 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/14'>Design login/signup page layout</a> (5 points)</li>
-                <li>#15 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/15'>Implement login/signup page layout</a> (5 points)</li>
-                <li>#16 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/16'>Implement login/signup functionality</a> (8 points)</li>
+                <li>#14 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/14'>Design login/signup page layout</a> (1 points)</li>
+                <li>#15 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/15'>Implement login/signup page layout</a> (1 points)</li>
+                <li>#16 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/16'>Implement login/signup functionality</a> (3 points)</li>
                 <li>#47 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/47'>Remember me function bugged</a> (2 points)</li>
-                <li>#55 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/55'>Add option to choose role in sign up</a> (3 points)</li>
+                <li>#55 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/55'>Add option to choose role in sign up</a> (1 points)</li>
             </ul>
         </td>
     </tr>
@@ -245,7 +245,7 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Low</td>
-        <td><strong>STORY POINTS</strong>: 3
+        <td><strong>STORY POINTS</strong>: 5
 <br>
         <strong>EXPLANATION</strong>: This relates to saving the customers information and the total amount to be paid.
 </td>
@@ -290,9 +290,9 @@
         <td colspan="4">
             <strong>TASKS</strong>
             <ul>
-                <li>#22 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/22'>Design checkout page layout</a> (3 points)</li>
-                <li>#23 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/23'>Implement checkout page layout</a> (5 points)</li>
-                <li>#24 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/24'>Implement checkout functionality</a> (8 points)</li>
+                <li>#22 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/22'>Design checkout page layout</a> (1 points)</li>
+                <li>#23 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/23'>Implement checkout page layout</a> (1 points)</li>
+                <li>#24 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/24'>Implement checkout functionality</a> (3 points)</li>
             </ul>
         </td>
     </tr>
@@ -356,7 +356,7 @@
         <td colspan="4">
             <strong>TASKS</strong>
             <ul>
-<li>#49 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49</a> (1 points)
+<li>#49 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49'></a> (1 points)
 </li>
                 <li>#50 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/50'>Implementation payment methods</a> (2 points)
 </li>
