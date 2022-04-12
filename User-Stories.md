@@ -191,19 +191,19 @@
     <tr>
         <td colspan="4">
             <strong>RISKS</strong>
-            <p></p>
+            <p>User not being able to register or their information is not stored properly in the database.</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>CONSEQUENCES</strong>
-            <p></p>
+            <p>Loss of customers and loss of sales.</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>COUNTERMEASURES</strong>
-            <p></p>
+            <p>Database testing</p>
         </td>
     </tr>
     <tr>
@@ -263,19 +263,19 @@
     <tr>
         <td colspan="4">
             <strong>RISKS</strong>
-            <p></p>
+            <p>Orders could be lost and never delivered.</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>CONSEQUENCES</strong>
-            <p></p>
+            <p>Loss of customers,sellers & sales.</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>COUNTERMEASURES</strong>
-            <p></p>
+            <p>Perform testing.</p>
         </td>
     </tr>
     <tr>
@@ -322,19 +322,19 @@
     <tr>
         <td colspan="4">
             <strong>RISKS</strong>
-            <p></p>
+            <p>Card information is not being accepted or stored properly and safely.</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>CONSEQUENCES</strong>
-            <p></p>
+            <p>Loss of customers, sellers and sales.</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>COUNTERMEASURES</strong>
-            <p></p>
+            <p>Database testing.</p>
         </td>
     </tr>
     <tr>
