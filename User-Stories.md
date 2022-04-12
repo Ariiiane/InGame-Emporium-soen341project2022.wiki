@@ -1,64 +1,4 @@
-## User Story 1 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/5'>Database Setup</a>
-<br>
-<table>
-    <tr>
-        <th colspan="4"><strong>DATABASE SETUP</strong></th>
-    </tr>
-    <tr>
-        <td colspan="4">
-            <strong>DESCRIPTION</strong>
-            <p>As a developer, I want to be able to easily interface with the database when developing the website. 
-                This means being able to perform CRUD operations easily in my pages as well as have a clear understanding of how the database is organized.</p>
-        </td>
-    </tr>
-    <tr>
-        <td><strong>PRIORITY</strong>: High</td>
-        <td><strong>STORY POINTS</strong>: 13</td>
-    </tr>
-    <tr>
-        <td colspan="4">
-            <strong>ACCEPTANCE TEST</strong>
-            <p></p>
-        </td>
-    </tr>
-    <tr>
-        <td colspan="4">
-            <strong>NEGATIVE ACCEPTANCE TEST</strong>
-            <p></p>
-        </td>
-    </tr>
-    <tr>
-        <td colspan="4">
-            <strong>RISKS</strong>
-            <p></p>
-        </td>
-    </tr>
-    <tr>
-        <td colspan="4">
-            <strong>CONSEQUENCES</strong>
-            <p></p>
-        </td>
-    </tr>
-    <tr>
-        <td colspan="4">
-            <strong>COUNTERMEASURES</strong>
-            <p></p>
-        </td>
-    </tr>
-    <tr>
-        <td colspan="4">
-            <strong>TASKS</strong>
-            <ul>
-                <li>#2 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/2'>Create database schema</a> (3 points)</li>
-                <li>#3 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/3'>Implement database schema</a> (5 points)</li>
-                <li>#4 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/4'>Implement database utility functions</a> (5 points)</li>
-            </ul>
-        </td>
-    </tr>
-</table>
-<br>
-
-## User Story 2 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/21'>Cart</a>
+## User Story 1 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/21'>Cart</a>
 <br>
 <table>
     <tr>
@@ -127,7 +67,7 @@
 </table>
 <br>
 
-## User Story 3 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/9'>Web Browsing</a>
+## User Story 2 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/9'>Web Browsing</a>
 <br>
 <table>
     <tr>
@@ -205,7 +145,7 @@
 </table>
 <br>
 
-## User Story 4 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/9'>Account Creation</a>
+## User Story 3 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/9'>Account Creation</a>
 <br>
 <table>
     <tr>
@@ -281,7 +221,7 @@
 </table>
 <br>
 
-## User Story 5 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/25'>Checkout</a>
+## User Story 4 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/25'>Checkout</a>
 <br>
 <table>
     <tr>
@@ -351,7 +291,7 @@
 </table>
 <br>
 
-## User Story 6 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49'>Payment</a>
+## User Story 5 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49'>Payment</a>
 <br>
 <table>
     <tr>
@@ -408,7 +348,7 @@
 </table>
 <br>
 
-## User Story 7 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/52'>Sellers Ad</a>
+## User Story 6 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/52'>Sellers Ad</a>
 <br>
 <table>
     <tr>
@@ -476,7 +416,7 @@
 </table>
 <br>
 
-## User Story 8 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/29'>Managing Profiles</a>
+## User Story 7 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/29'>Managing Profiles</a>
 <br>
 <table>
     <tr>
