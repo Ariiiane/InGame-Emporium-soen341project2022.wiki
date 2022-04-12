@@ -356,7 +356,7 @@
         <td colspan="4">
             <strong>TASKS</strong>
             <ul>
-<li>#49 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49'></a> (1 points)
+<li>#49 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49'>Two Payment Methods</a> (1 points)
 </li>
                 <li>#50 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/50'>Implementation payment methods</a> (2 points)
 </li>
