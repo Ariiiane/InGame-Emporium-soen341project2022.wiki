@@ -15,7 +15,7 @@
         <td><strong>PRIORITY</strong>: Medium</td>
         <td><strong>STORY POINTS</strong>: 10 
 <br>
-         This user story relates to different operations that are stored in the database.
+         <strong>EXPLANATION</strong>:This user story relates to different operations that are stored in the database.
         </td>
     </tr>
     <tr>
