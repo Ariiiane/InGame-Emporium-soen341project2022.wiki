@@ -98,19 +98,19 @@
     <tr>
         <td colspan="4">
             <strong>RISKS</strong>
-            <p></p>
+            <p>Unable to populate the cart with order data and/or the cart fails to update the pricing (total).</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>CONSEQUENCES</strong>
-            <p></p>
+            <p>Poor user experience and use of website. Loss of sales, customer and sellers.</p>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>COUNTERMEASURES</strong>
-            <p></p>
+            <p>Testing to avoid this issue.</p>
         </td>
     </tr>
     <tr>
