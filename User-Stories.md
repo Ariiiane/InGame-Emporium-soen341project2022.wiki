@@ -60,6 +60,7 @@
             <strong>TASKS</strong>
             <ul>
                 <li>#10 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/10>Design header & footer</a> (1 points)</li>
+<li>#10 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/10>Design header & footer</a> (1 points)</li>
                 <li>#11 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/11'>Design & implement site-wide style</a> (1 points)</li>
                 <li>#12 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/12'>Implement header & footer templates</a> (3 points)</li>
             </ul>
