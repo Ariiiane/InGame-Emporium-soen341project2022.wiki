@@ -313,7 +313,7 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Low</td>
-        <td><strong>STORY POINTS</strong>: 3
+        <td><strong>STORY POINTS</strong>: 2
 <br>
         <strong>EXPLANATION</strong>: This relates to saving the customers card information.
 </td>
@@ -356,8 +356,6 @@
         <td colspan="4">
             <strong>TASKS</strong>
             <ul>
-<li>#49 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49'>Two Payment Methods</a> (1 points)
-</li>
                 <li>#50 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/50'>Implementation payment methods</a> (2 points)
 </li>
             </ul>
