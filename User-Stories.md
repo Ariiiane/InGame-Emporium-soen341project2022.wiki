@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Medium</td>
-        <td><strong>STORY POINTS</strong>: 10 
+        <td><strong>STORY POINTS</strong>: 8 
 <br>
          <strong>EXPLANATION</strong>: This user story relates to different operations that are stored in the database.
         </td>
@@ -63,7 +63,7 @@
                 <li>#18 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/18'>Design cart page</a> (1 points)</li>
                 <li>#19 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/19'>Implement cart page layout</a> (1 points)</li>
                 <li>#20 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/20'>Implement cart functionality</a> (5 points)</li>
-                <li>#61 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/61'>A user that is not logged in can proceed to checkout</a> (3 points)</li>
+                <li>#61 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/61'>A user that is not logged in can proceed to checkout</a> (1 points)</li>
             </ul>
         </td>
     </tr>
