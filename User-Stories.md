@@ -1,4 +1,75 @@
-## User Story 1 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/21'>Cart</a>
+## User Story 1 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/13'>Persistent styling</a>
+<br>
+<table>
+    <tr>
+        <th colspan="4"><strong>CART</strong></th>
+    </tr>
+    <tr>
+        <td colspan="4">
+            <strong>DESCRIPTION</strong>
+            <p>As a user, I want the browsing experience to be seamless, because some websites nowadays have incoherent navigation and styling, which is confusing when I am browsing (and might deter me from staying on the website for very long).</p>
+        </td>
+    </tr>
+    <tr>
+        <td><strong>PRIORITY</strong>: Medium</td>
+        <td><strong>STORY POINTS</strong>: 8 
+<br>
+         <strong>EXPLANATION</strong>: This user story relates to different operations that are stored in the database.
+        </td>
+    </tr>
+    <tr>
+        <td colspan="4">
+            <strong>ACCEPTANCE TEST</strong>
+            <ul>
+                <li>User can add and remove items to their cart.</li>
+                <li>User receives a confirmation message of modifications done to his cart.</li>
+                <li>User can view their cart items.</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="4">
+            <strong>NEGATIVE ACCEPTANCE TEST</strong>
+            <ul>
+                <li>User cannot add items to their cart when clicking the "add to cart" button.</li>
+                <li>User cannot remove items from their cart when clicking the "remove" button.</li>
+                <li>User cannot view their cart items.</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="4">
+            <strong>RISKS</strong>
+            <p>Unable to populate the cart with order data and/or the cart fails to update the pricing (total).</p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="4">
+            <strong>CONSEQUENCES</strong>
+            <p>Poor user experience and use of website. Loss of sales, customer and sellers.</p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="4">
+            <strong>COUNTERMEASURES</strong>
+            <p>Testing to avoid this issue.</p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="4">
+            <strong>TASKS</strong>
+            <ul>
+                <li>#18 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/18'>Design cart page</a> (1 points)</li>
+                <li>#19 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/19'>Implement cart page layout</a> (1 points)</li>
+                <li>#20 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/20'>Implement cart functionality</a> (5 points)</li>
+                <li>#61 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/61'>A user that is not logged in can proceed to checkout</a> (1 points)</li>
+            </ul>
+        </td>
+    </tr>
+</table>
+<br>
+
+## User Story 2 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/21'>Cart</a>
 <br>
 <table>
     <tr>
@@ -70,7 +141,7 @@
 </table>
 <br>
 
-## User Story 2 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/9'>Web Browsing</a>
+## User Story 3 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/9'>Web Browsing</a>
 <br>
 <table>
     <tr>
@@ -151,7 +222,7 @@
 </table>
 <br>
 
-## User Story 3 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/17'>Account Creation</a>
+## User Story 4 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/17'>Account Creation</a>
 <br>
 <table>
     <tr>
@@ -230,7 +301,7 @@
 </table>
 <br>
 
-## User Story 4 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/25'>Checkout</a>
+## User Story 5 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/25'>Checkout</a>
 <br>
 <table>
     <tr>
@@ -299,7 +370,7 @@
 </table>
 <br>
 
-## User Story 5 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49'>Payment</a>
+## User Story 6 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/49'>Payment</a>
 <br>
 <table>
     <tr>
@@ -364,7 +435,7 @@
 </table>
 <br>
 
-## User Story 6 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/52'>Sellers Ad</a>
+## User Story 7 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/52'>Sellers Ad</a>
 <br>
 <table>
     <tr>
@@ -432,7 +503,7 @@
 </table>
 <br>
 
-## User Story 7 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/29'>Managing Profiles</a>
+## User Story 8 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/29'>Managing Profiles</a>
 <br>
 <table>
     <tr>
