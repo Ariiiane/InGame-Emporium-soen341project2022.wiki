@@ -59,10 +59,9 @@
         <td colspan="4">
             <strong>TASKS</strong>
             <ul>
-                <li>#18 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/18'>Design cart page</a> (1 points)</li>
-                <li>#19 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/19'>Implement cart page layout</a> (1 points)</li>
-                <li>#20 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/20'>Implement cart functionality</a> (5 points)</li>
-                <li>#61 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/61'>A user that is not logged in can proceed to checkout</a> (1 points)</li>
+                <li>#10 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/10>Design header & footer</a> (1 points)</li>
+                <li>#11 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/11'>Design & implement site-wide style</a> (1 points)</li>
+                <li>#12 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/12'>Implement header & footer templates</a> (3 points)</li>
             </ul>
         </td>
     </tr>
