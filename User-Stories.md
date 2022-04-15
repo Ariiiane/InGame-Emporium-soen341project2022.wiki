@@ -380,7 +380,7 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Low</td>
-        <td><strong>STORY POINTS</strong>: 5
+        <td><strong>STORY POINTS</strong>: 8
 <br>
 <strong>EXPLANATION</strong>: This user story involves the sellers to be able to post special promotions (display + database).
 </td>
@@ -426,7 +426,8 @@
             <strong>TASKS</strong>
             <ul>
                 <li>#53 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/53'>Add space for ads</a> (2 points)</li>
-                <li>#54 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/54'>Create database table for ads</a> (3 points)</li>
+                <li>#54 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/54'>Create database table for ads</a> (3 points)</li><li>#63 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/63'>Add sellers posting ads (3 points)</li>
+
             </ul>
         </td>
     </tr>
