@@ -14,16 +14,15 @@
         <td><strong>PRIORITY</strong>: High</td>
         <td><strong>STORY POINTS</strong>: 5 
 <br>
-         <strong>EXPLANATION</strong>: This user story relates to different operations that are stored in the database.
+         <strong>EXPLANATION</strong>: This relates to creating and designing a nice and user friendly interface for the user.
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>ACCEPTANCE TEST</strong>
             <ul>
-                <li>User can add and remove items to their cart.</li>
-                <li>User receives a confirmation message of modifications done to his cart.</li>
-                <li>User can view their cart items.</li>
+                <li>User see the same footer on every pages.</li>
+                <li>User see the same header on every pages.</li>
             </ul>
         </td>
     </tr>
@@ -31,16 +30,15 @@
         <td colspan="4">
             <strong>NEGATIVE ACCEPTANCE TEST</strong>
             <ul>
-                <li>User cannot add items to their cart when clicking the "add to cart" button.</li>
-                <li>User cannot remove items from their cart when clicking the "remove" button.</li>
-                <li>User cannot view their cart items.</li>
+                <li>User cannot see any footer or header on the page.</li>
+                <li>User see difference in between the header/footer in between page.</li>
             </ul>
         </td>
     </tr>
     <tr>
         <td colspan="4">
             <strong>RISKS</strong>
-            <p>Unable to populate the cart with order data and/or the cart fails to update the pricing (total).</p>
+            <p>The header and footer cannot be adapted to the different design of the pages.</p>
         </td>
     </tr>
     <tr>
@@ -60,7 +58,7 @@
             <strong>TASKS</strong>
             <ul>
                 <li>#10 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/10>Design header & footer</a> (1 points)</li>
-<li>#10 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/10>Design header & footer</a> (1 points)</li>
+
                 <li>#11 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/11'>Design & implement site-wide style</a> (1 points)</li>
                 <li>#12 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/12'>Implement header & footer templates</a> (3 points)</li>
             </ul>
