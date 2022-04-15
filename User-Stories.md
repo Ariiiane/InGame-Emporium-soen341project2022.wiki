@@ -450,7 +450,7 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: Medium</td>
-        <td><strong>STORY POINTS</strong>: 30
+        <td><strong>STORY POINTS</strong>: 22
 <br>
 <strong>EXPLANATION</strong>: This relates to different users' information to be stored into the database. For each role, there is a different access to pages from the website.
 </td>
@@ -509,12 +509,10 @@
             <strong>TASKS</strong>
             <ul>
                 <li>#26 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/26'>Design manage user profile</a> (3 points)</li>
-                <li>#27 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/27'>Implement manage user profile layout</a> (5 points)</li>
-                <li>#28 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/28'>Implement manage user profile functionality</a> (8 points)</li>
+                <li>#28 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/28'>Implement manage user profile functionality</a> (11 points)</li>
                 <li>#33 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/33'>Implement manage user profile layout -admin user</a> (3 points)</li>
                 <li>#34 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/34'>Implement manage user profile layout - seller user</a> (3 points)</li>
-                <li>#35 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/35'>Implement manage user profile layout - buyer user</a> (3 points)</li>
-                <li>#56 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/28'>Implement sellers posting products</a> (5 points)</li>
+                <li>#35 <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/35'>Implement manage user profile layout - buyer user</a> (2 points)</li>
             </ul>
         </td>
     </tr>
