@@ -2,7 +2,7 @@
 <br>
 <table>
     <tr>
-        <th colspan="4"><strong>CART</strong></th>
+        <th colspan="4"><strong>PERSISTENT STYLING</strong></th>
     </tr>
     <tr>
         <td colspan="4">
@@ -12,7 +12,7 @@
     </tr>
     <tr>
         <td><strong>PRIORITY</strong>: High</td>
-        <td><strong>STORY POINTS</strong>: 8 
+        <td><strong>STORY POINTS</strong>: 5 
 <br>
          <strong>EXPLANATION</strong>: This user story relates to different operations that are stored in the database.
         </td>
