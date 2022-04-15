@@ -151,7 +151,7 @@
 </table>
 <br>
 
-## User Story 3 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/9'>Account Creation</a>
+## User Story 3 - <a href='https://github.com/Ariiiane/InGame-Emporium-soen341project2022/issues/17'>Account Creation</a>
 <br>
 <table>
     <tr>
