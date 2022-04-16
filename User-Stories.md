@@ -525,10 +525,8 @@
         <td colspan="4">
             <strong>ACCEPTANCE TEST</strong>
             <ul>
-				<li>User is able to register securely their payment method.</li>
-                <li>User can see the exact total amount that needs to be paid.</li>
-                <li>User can see all the information related to the order.</li>
-				<li>Several payment methods may be suggested to the user and perfectly and securely implemented.</li>
+				<li>User is able to login with their credentials.</li>
+                <li>User can access what they are suppose to access based on their roles.</li>
 			</ul>
         </td>
     </tr>
@@ -536,10 +534,8 @@
         <td colspan="4">
             <strong>NEGATIVE ACCEPTANCE TEST</strong>
             <ul>
-				<li>User cannot select payment methods.</li>
-                <li>User cannot see the exact total amount that needs to be paid.</li>
-				<li>User cannot see all the information related to the order.</li>
-				<li>User cannot enter their payment details to checkout.</li>
+				<li>User is not able to login with their credentials.</li>
+                <li>User cannot access what they are suppose to access based on their roles.</li>
 			</ul>
         </td>
     </tr>
