@@ -103,7 +103,10 @@
 		</td>
 		<td>Designing the Cart page layout</td>
 		<td>Implementation of the cart</td>
-		<td> Fix bug at cart/checkout </td>
+		<td> <li>Fix bug at cart/checkout</li>
+<li>Video presentation</li>
+</td>
+
 	</tr>
 	<tr>
 		<td>Chloe Hei Yu Law</td>
@@ -123,6 +126,7 @@
 			<ul>
 				<li>Fix bug in authentication and creation</li>
 				<li>Enhancement to add option to choose role in sign up</li>
+<li>Video presentation</li>
 			</ul>
 		</td>
 	</tr>
