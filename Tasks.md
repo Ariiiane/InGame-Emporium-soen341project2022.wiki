@@ -126,7 +126,7 @@
 			<ul>
 				<li>Fix bug in authentication and creation</li>
 				<li>Enhancement to add option to choose role in sign up</li>
-<li>Video presentation</li>
+                                <li>Video presentation</li>
 			</ul>
 		</td>
 	</tr>
