@@ -103,10 +103,10 @@
 		</td>
 		<td>Designing the Cart page layout</td>
 		<td>Implementation of the cart</td>
-		<td> <li>Fix bug at cart/checkout</li>
-<li>Video presentation</li>
-</td>
-
+		<td> 
+                       <li>Fix bug at cart/checkout</li>
+                       <li>Video presentation</li>
+                </td>
 	</tr>
 	<tr>
 		<td>Chloe Hei Yu Law</td>
